@@ -1,0 +1,7 @@
+# Copy this file to config.py and update values before running the scripts.
+PROJECT_ID = "YOUR_PROJECT_ID"  # e.g. qwiklabs-gcp-01-35b95e1f12ed
+PUBSUB_TOPIC = "climate-topic"
+PUBSUB_SUBSCRIPTION = "climate-sub"
+BQ_DATASET = "climate_data"
+BQ_TABLE = "sensor_readings"
+PUBLISH_INTERVAL_SECONDS = 3
